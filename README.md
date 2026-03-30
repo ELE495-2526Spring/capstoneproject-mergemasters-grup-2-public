@@ -18,6 +18,27 @@
 
 ---
 
+## 📑 Table of Contents
+
+- [📸 Product Showcase](#-product-showcase)
+- [📌 Overview](#-overview)
+- [👥 Team](#-team)
+- [🏗️ System Architecture](#️-system-architecture)
+- [⚙️ Technical Highlights](#️-technical-highlights)
+- [📂 Repository Structure](#-repository-structure)
+- [🚀 Getting Started](#-getting-started)
+  - [Prerequisites](#prerequisites)
+  - [1. Install System Dependencies](#1-install-system-dependencies)
+  - [2. Set Up the Python Environment](#2-set-up-the-python-environment)
+  - [3. Flash the Arduino Firmware](#3-flash-the-arduino-firmware)
+  - [4. Launch the Server](#4-launch-the-server)
+- [🔧 Configuration](#-configuration)
+- [📡 Communication Protocol](#-communication-protocol)
+- [🧪 Inline Testing](#-inline-testing)
+- [📜 License](#-license)
+
+---
+
 ## 📸 Product Showcase
 
 <p align="center">
